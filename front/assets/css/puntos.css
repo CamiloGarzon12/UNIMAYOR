@@ -1,0 +1,36 @@
+/* Layout de dos columnas (similar a participación) */
+.puntos-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr; /* Formulario un poco más ancho */
+    gap: 20px;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .puntos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.puntos-form {
+    padding: 20px;
+}
+
+/* Color destacado para los puntos asignados (+150, +250...) */
+.valor-puntos {
+    color: #fbbc04; /* Color amarillo/naranja igual al de la imagen */
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+/* Ajuste de las píldoras azules para que se vean como barras de progreso llenas */
+.pill-criterio {
+    display: inline-block;
+    height: 18px;
+    background-color: #004fb6;
+    border-radius: 9px;
+}
+
+.pill-criterio.largo { width: 70px; }
+.pill-criterio.medio { width: 50px; }
+.pill-criterio.corto { width: 40px; }

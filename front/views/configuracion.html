@@ -1,0 +1,102 @@
+<div class="view-container">
+    <div class="view-header">
+        <div class="header-titles">
+            <h1 class="main-title">Configuración del Sistema</h1>
+            <p class="sub-title">Gestione las cuentas de administrador y personal de apoyo</p>
+        </div>
+        <button id="btn-nuevo-usuario" class="btn btn-primary"><i class="fa-solid fa-user-plus"></i> Nuevo Usuario</button>
+    </div>
+
+    <div class="card table-card">
+        <div class="card-header bg-white">
+            <i class="fa-solid fa-users-gear icon-blue"></i>
+            <span>Usuarios con acceso al sistema</span>
+        </div>
+        <div class="table-responsive">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo Institucional</th>
+                        <th>Rol</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-usuarios-body"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal-nuevo-usuario">
+    <div class="modal-content">
+        <button class="btn-close-modal" id="btn-cerrar-x-user"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-header">
+            <h3>Registrar Usuario</h3>
+            <p>Dé acceso a un nuevo miembro del equipo</p>
+        </div>
+        <form id="form-usuario">
+            <div class="form-grid">
+                <div class="form-group full-width">
+                    <label>Nombre Completo</label>
+                    <input type="text" id="user-nombre" required>
+                </div>
+                <div class="form-group full-width">
+                    <label>Correo Electrónico</label>
+                    <input type="email" id="user-correo" required>
+                </div>
+                <div class="form-group">
+                    <label>Rol en el Sistema</label>
+                    <select id="user-rol" required>
+                        <option value="Administrador">Administrador</option>
+                        <option value="Coordinador">Coordinador</option>
+                        <option value="Soporte">Soporte</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Contraseña Temporal</label>
+                    <input type="text" id="user-pass" value="Unimayor2026*" required>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-cancel" id="btn-cancelar-user">Cancelar</button>
+                <button type="submit" class="btn btn-primary">Crear Cuenta</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal-editar-usuario">
+    <div class="modal-content">
+        <button class="btn-close-modal" id="btn-cerrar-x-edit-user"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-header">
+            <h3>Editar Usuario</h3>
+            <p>Modifique los permisos o datos de contacto</p>
+        </div>
+        <form id="form-editar-usuario">
+            <input type="hidden" id="edit-user-id">
+            <div class="form-grid">
+                <div class="form-group full-width">
+                    <label>Nombre Completo</label>
+                    <input type="text" id="edit-user-nombre" required>
+                </div>
+                <div class="form-group full-width">
+                    <label>Correo Electrónico</label>
+                    <input type="email" id="edit-user-correo" required>
+                </div>
+                <div class="form-group full-width">
+                    <label>Rol en el Sistema</label>
+                    <select id="edit-user-rol" required>
+                        <option value="Administrador">Administrador</option>
+                        <option value="Coordinador">Coordinador</option>
+                        <option value="Soporte">Soporte</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-cancel" id="btn-cancelar-edit-user">Cancelar</button>
+                <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+            </div>
+        </form>
+    </div>
+</div>
